@@ -1,3 +1,4 @@
+
 import React, { useState } from "react";
 import "../Css/Contact.css";
 
@@ -13,9 +14,9 @@ function Contact() {
   const [statusMessage, setStatusMessage] = useState("");
   const [statusType, setStatusType] = useState("");
 
-  // WhatsApp Number
+  // WhatsApp Number: +91 81600 72383
   // Country code + number without "+" or spaces
-  const WHATSAPP_NUMBER = "919429424019";
+  const WHATSAPP_NUMBER = "918160072383";
 
   // Handle Normal Input Changes
   const handleChange = (e) => {
@@ -124,7 +125,6 @@ Date: ${new Date().toLocaleString("en-IN")}
 
       {/* HERO SECTION */}
       <section className="contact-hero">
-
         <span>GET IN TOUCH</span>
 
         <h1>Contact Us</h1>
@@ -133,7 +133,6 @@ Date: ${new Date().toLocaleString("en-IN")}
           Have questions about financial planning,
           investments or insurance? We are here to help.
         </p>
-
       </section>
 
       {/* CONTACT SECTION */}
@@ -172,7 +171,7 @@ Date: ${new Date().toLocaleString("en-IN")}
 
             <div>
               <h3>Phone Number</h3>
-              <p>+91 8160072383</p>
+              <p>+91 81600 72383</p>
             </div>
           </div>
 
