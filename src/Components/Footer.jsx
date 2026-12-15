@@ -3,10 +3,9 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 import {
-  FaFacebook,
   FaInstagram,
   FaYoutube,
-  FaLinkedin,
+  FaWhatsapp,
   FaMapMarkerAlt,
   FaPhoneAlt,
   FaEnvelope,
@@ -29,28 +28,21 @@ function Footer() {
           </h2>
 
           <p>
-            At Karma Financial Solutions, we deliver insightful market research and strategic financial guidance to help you make confident, data-driven decisions.
+            At Karma Financial Solutions, we deliver insightful market research
+            and strategic financial guidance to help you make confident,
+            data-driven decisions.
 
-We follow strict regulatory standards and prioritize transparency, integrity, and personalized service—so you always receive the support you can trust.
+            We follow strict regulatory standards and prioritize transparency,
+            integrity, and personalized service—so you always receive the
+            support you can trust.
           </p>
 
-          {/* Social Media - Original Brand Colors */}
+          {/* Social Media */}
           <div className="footer-social">
-
-            {/* Facebook */}
-            <a
-              href="https://www.facebook.com/"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Facebook"
-              className="facebook"
-            >
-              <FaFacebook />
-            </a>
 
             {/* Instagram */}
             <a
-              href="https://www.instagram.com/"
+              href="https://www.instagram.com/karmfinancial?igsh=MXRiejJqd3VzMWt0bQ%3D%3D"
               target="_blank"
               rel="noreferrer"
               aria-label="Instagram"
@@ -61,7 +53,7 @@ We follow strict regulatory standards and prioritize transparency, integrity, an
 
             {/* YouTube */}
             <a
-              href="https://www.youtube.com/"
+              href="https://www.youtube.com/@stockmovein?si=2dA8V_h7mxcPzds6"
               target="_blank"
               rel="noreferrer"
               aria-label="YouTube"
@@ -70,15 +62,15 @@ We follow strict regulatory standards and prioritize transparency, integrity, an
               <FaYoutube />
             </a>
 
-            {/* LinkedIn */}
+            {/* WhatsApp */}
             <a
-              href="https://www.linkedin.com/"
+              href="https://wa.me/918160072383"
               target="_blank"
               rel="noreferrer"
-              aria-label="LinkedIn"
-              className="linkedin"
+              aria-label="WhatsApp"
+              className="whatsapp"
             >
-              <FaLinkedin />
+              <FaWhatsapp />
             </a>
 
           </div>
@@ -149,19 +141,19 @@ We follow strict regulatory standards and prioritize transparency, integrity, an
 
       {/* Footer Bottom */}
       <div className="footer-bottom">
-  <p>
-    © {new Date().getFullYear()} Karma Financial Solutions |
-    Made with 🫶🏻 by{" "}
-    <a
-      href="https://techstrota.com/"
-      target="_blank"
-      rel="noreferrer"
-      className="techstrota-link"
-    >
-      Techstrota
-    </a>
-  </p>
-</div>
+        <p>
+          © {new Date().getFullYear()} Karma Financial Solutions |
+          Made with 🫶🏻 by{" "}
+          <a
+            href="https://techstrota.com/"
+            target="_blank"
+            rel="noreferrer"
+            className="techstrota-link"
+          >
+            Techstrota
+          </a>
+        </p>
+      </div>
 
     </footer>
   );

@@ -12,8 +12,8 @@ import {
 import Header from "./Components/Header";
 import Footer from "./Components/Footer";
 import Servicedetails from "./Components/Servicedetails";
-import ScrollToTop from "./Components/ScrollToTop";
-import FloatingContact from "./Components/FloatingContact";
+
+
 
 // STEP 3: Import Website Pages
 import Home from "./Pages/Home";
@@ -34,8 +34,7 @@ function App() {
   return (
     <BrowserRouter>
 
-      {/* Automatically scroll to top when changing pages */}
-      <ScrollToTop />
+     
 
       {/* Main Website Container */}
       <div className="app-container">
@@ -98,8 +97,7 @@ function App() {
 
         {/* Website Footer */}
         <Footer />
-           {/* Floating Contact Buttons */}
-      <FloatingContact />
+           
 
       </div>
 
