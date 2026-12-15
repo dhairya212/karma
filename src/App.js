@@ -84,11 +84,8 @@ function App() {
             <Route path="/blogs" element={<Blogs />} />
 
             {/* Individual Blog Details Page */}
-            <Route
-              path="/Blogs/:id"
-              element={<BlogDetails />}
-            />
-
+            <Route path="/blogs/:slug" element={<BlogDetails />} />
+            <Route path="/blog/:slug" element={<BlogDetails />} />
             {/* FAQs Page */}
             <Route path="/faqs" element={<Faqs />} />
 
