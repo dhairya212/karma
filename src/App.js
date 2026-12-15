@@ -8,14 +8,15 @@ import {
   Route
 } from "react-router-dom";
 
-// STEP 2: Import Header and Footer
+// STEP 2: Import Header, Footer, and Service Details
 import Header from "./Components/Header";
 import Footer from "./Components/Footer";
 import Servicedetails from "./Components/Servicedetails";
 
+// STEP 3: Import ScrollToTop Component
+import ScrollToTop from "./Components/ScrollToTop";
 
-
-// STEP 3: Import Website Pages
+// STEP 4: Import Website Pages
 import Home from "./Pages/Home";
 import About from "./Pages/About";
 import Services from "./Pages/Services";
@@ -26,15 +27,16 @@ import BlogDetails from "./Pages/BlogDetails";
 import Faqs from "./Pages/Faqs";
 import EMICalculatorPage from "./Pages/EMICalculatorPage";
 
-// STEP 4: Import App CSS
+// STEP 5: Import App CSS
 import "./App.css";
 
-// STEP 5: Create App Component
+// STEP 6: Create App Component
 function App() {
   return (
     <BrowserRouter>
 
-     
+      {/* Automatically Scroll to Top on Page Change */}
+      <ScrollToTop />
 
       {/* Main Website Container */}
       <div className="app-container">
@@ -90,14 +92,12 @@ function App() {
             {/* FAQs Page */}
             <Route path="/faqs" element={<Faqs />} />
 
-            
           </Routes>
 
         </main>
 
         {/* Website Footer */}
         <Footer />
-           
 
       </div>
 
@@ -105,5 +105,5 @@ function App() {
   );
 }
 
-// STEP 6: Export App
+// STEP 7: Export App
 export default App;
