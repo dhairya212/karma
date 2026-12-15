@@ -1,0 +1,694 @@
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.services-container {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.services-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 85px 8%;
+  min-height: 480px;
+  background: linear-gradient(120deg, #f0fdf4, #ffffff);
+}
+
+.services-hero-content {
+  flex: 1;
+}
+
+.services-hero-content > span,
+.services-intro > span,
+.benefits-content > span {
+  color: #16a34a;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.services-hero-content h1 {
+  color: #14532d;
+  font-size: 46px;
+  line-height: 1.3;
+  margin: 20px 0;
+}
+
+.services-hero-content h1 strong {
+  display: block;
+  color: #16a34a;
+}
+
+.services-hero-content p {
+  color: #65758a;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.services-hero-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #15803d;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.services-hero-btn:hover {
+  background: #166534;
+}
+
+/* =========================
+   HERO CARD
+========================= */
+
+.services-hero-card {
+  flex: 1;
+  max-width: 400px;
+  min-height: 280px;
+  padding: 40px 30px;
+  background: white;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(18, 52, 90, 0.12);
+}
+
+.services-hero-icon {
+  font-size: 65px;
+  margin-bottom: 20px;
+}
+
+.services-hero-card h2 {
+  color: #14532d;
+  margin-bottom: 15px;
+}
+
+.services-hero-card p {
+  color: #65758a;
+  line-height: 1.8;
+}
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.services-intro {
+  padding: 75px 8% 30px;
+  text-align: center;
+  max-width: 850px;
+  margin: auto;
+}
+
+.services-intro h2 {
+  color: #14532d;
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.services-intro p {
+  color: #65758a;
+  line-height: 1.8;
+}
+
+/* =========================
+   SERVICE CARDS
+========================= */
+
+.services-list {
+  padding: 40px 8% 85px;
+  background: #f0fdf4;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.services-card {
+  padding: 35px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.services-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(18, 52, 90, 0.12);
+}
+
+.services-icon {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.services-card h3 {
+  color: #14532d;
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
+.services-card p {
+  color: #65758a;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.services-card h4 {
+  color: #14532d;
+  margin-bottom: 18px;
+}
+
+.services-card ul {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.services-card li {
+  display: flex;
+  gap: 10px;
+  color: #52657b;
+  margin-bottom: 13px;
+  font-size: 14px;
+}
+
+.services-card li span {
+  color: #16a36a;
+  font-weight: bold;
+}
+
+.service-contact-link {
+  display: inline-block;
+  color: #15803d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.service-contact-link:hover {
+  color: #166534;
+}
+
+/* =========================
+   BENEFITS SECTION
+========================= */
+
+.services-benefits {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 85px 8%;
+}
+
+.benefits-content {
+  flex: 1;
+}
+
+.benefits-content h2 {
+  color: #14532d;
+  font-size: 34px;
+  line-height: 1.4;
+  margin: 18px 0;
+}
+
+.benefits-content p {
+  color: #65758a;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.benefits-content ul {
+  list-style: none;
+}
+
+.benefits-content li {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+  color: #354b63;
+}
+
+.benefits-content li span {
+  color: #16a36a;
+  font-weight: bold;
+}
+
+.benefits-card {
+  flex: 1;
+  max-width: 380px;
+  min-height: 280px;
+  padding: 40px 30px;
+  background: #dcfce7;
+  border-radius: 18px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.benefits-icon {
+  font-size: 65px;
+  margin-bottom: 20px;
+}
+
+.benefits-card h3 {
+  color: #14532d;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.benefits-card p {
+  color: #65758a;
+  line-height: 1.8;
+}
+
+/* =========================
+   CTA SECTION
+========================= */
+
+.services-cta {
+  padding: 75px 8%;
+  text-align: center;
+  background: #166534;
+  color: white;
+}
+
+.services-cta h2 {
+  font-size: 34px;
+  margin-bottom: 18px;
+}
+
+.services-cta p {
+  color: #dcfce7;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.services-cta-btn {
+  display: inline-block;
+  background: white;
+  color: #15803d;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.services-cta-btn:hover {
+  background: #dcfce7;
+}
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+  .services-hero,
+  .services-benefits {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .services-hero-card,
+  .benefits-card {
+    width: 100%;
+  }
+
+  .benefits-content ul {
+    display: inline-block;
+    text-align: left;
+  }
+
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 550px) {
+
+  .services-hero {
+    padding: 55px 6%;
+  }
+
+  .services-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .services-intro {
+    padding: 55px 6% 25px;
+  }
+
+  .services-intro h2 {
+    font-size: 29px;
+  }
+
+  .services-list {
+    padding: 30px 6% 60px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-card {
+    padding: 25px 20px;
+  }
+
+  .services-benefits {
+    padding: 60px 6%;
+  }
+
+  .benefits-content h2 {
+    font-size: 28px;
+  }
+
+  .services-cta {
+    padding: 55px 6%;
+  }
+
+  .services-cta h2 {
+    font-size: 27px;
+  }
+
+}
+
+
+/*animations*/
+/* Card Hover Animation */
+
+.service-card,
+.blog-card,
+.about-card,
+.faq-card {
+  transition: all 0.4s ease;
+}
+
+.service-card:hover,
+.blog-card:hover,
+.about-card:hover,
+.faq-card:hover {
+  transform: translateY(-8px);
+}
+
+
+
+
+
+/* =================================
+   SERVICES PAGE ANIMATIONS
+================================= */
+
+/* Hero Content Slide Animation */
+
+.services-hero-content {
+  animation: servicesSlideLeft 1s ease both;
+}
+
+.services-hero-card {
+  animation: servicesSlideRight 1s ease both;
+}
+
+/* Hero Icon Floating Animation */
+
+.services-hero-icon {
+  animation: servicesFloat 3s ease-in-out infinite;
+}
+
+/* Hero Button Animation */
+
+.services-hero-btn {
+  transition: all 0.3s ease;
+}
+
+.services-hero-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(18, 52, 90, 0.2);
+}
+
+/* Introduction Animation */
+
+.services-intro {
+  animation: servicesFadeUp 1s ease both;
+}
+
+/* Service Cards Animation */
+
+.services-card {
+  animation: servicesFadeUp 0.8s ease both;
+  transition: transform 0.4s ease,
+              box-shadow 0.4s ease;
+}
+
+.services-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(18, 52, 90, 0.15);
+}
+
+/* Service Icons Animation */
+
+.services-icon {
+  transition: transform 0.4s ease;
+}
+
+.services-card:hover .services-icon {
+  transform: scale(1.15) rotate(5deg);
+}
+
+/* Service Contact Link Animation */
+
+.service-contact-link {
+  transition: all 0.3s ease;
+}
+
+.service-contact-link:hover {
+  transform: translateX(6px);
+}
+
+/* Benefits Content Animation */
+
+.benefits-content {
+  animation: servicesSlideLeft 1s ease both;
+}
+
+/* Benefits Card Animation */
+
+.benefits-card {
+  animation: servicesZoom 1s ease both;
+  transition: transform 0.4s ease,
+              box-shadow 0.4s ease;
+}
+
+.benefits-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(18, 52, 90, 0.15);
+}
+
+/* Benefits Icon Animation */
+
+.benefits-icon {
+  animation: servicesFloat 3s ease-in-out infinite;
+}
+
+/* CTA Section Animation */
+
+.services-cta h2,
+.services-cta p {
+  animation: servicesFadeUp 1s ease both;
+}
+
+/* CTA Button Animation */
+
+.services-cta-btn {
+  transition: all 0.3s ease;
+}
+
+.services-cta-btn:hover {
+  transform: translateY(-5px) scale(1.04);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* =================================
+   KEYFRAMES
+================================= */
+
+@keyframes servicesFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes servicesSlideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes servicesSlideRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes servicesFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes servicesZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =================================
+   ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .services-hero-content,
+  .services-hero-card,
+  .services-hero-icon,
+  .services-intro,
+  .services-card,
+  .benefits-content,
+  .benefits-card,
+  .benefits-icon,
+  .services-cta h2,
+  .services-cta p {
+    animation: none !important;
+  }
+
+  .services-card,
+  .services-hero-btn,
+  .services-cta-btn,
+  .benefits-card {
+    transition: none !important;
+  }
+}
+
+
+
+/* RESPONSIVE DESIGN FOR ALL DEVICES */
+
+@media (max-width: 1024px) {
+  /* Tablet and small laptop */
+}
+
+@media (max-width: 768px) {
+  /* Tablet and mobile */
+}
+
+@media (max-width: 480px) {
+  /* Small mobile devices */
+}
+
+
+
+/* SERVICE BUTTON CONTAINER */
+
+.services-card-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+/* LEARN MORE BUTTON */
+
+.services-learn-btn {
+  display: inline-block;
+  padding: 11px 18px;
+  background: #14532d;
+  color: #ffffff !important;
+  text-decoration: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.services-learn-btn:hover {
+  background: #16a34a;
+  color: #ffffff !important;
+}
+
+/* ENQUIRE NOW BUTTON */
+
+.services-enquire-btn {
+  display: inline-block;
+  padding: 11px 18px;
+  background: #16a34a;
+  color: #ffffff !important;
+  text-decoration: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.services-enquire-btn:hover {
+  background: #14532d;
+  color: #ffffff !important;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+
+  .services-card-buttons {
+    flex-direction: column;
+  }
+
+  .services-learn-btn,
+  .services-enquire-btn {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+}

@@ -1,0 +1,363 @@
+/* =========================================
+   GLOBAL SETTINGS
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.dharma-header {
+  width: 100%;
+  background: #ffffff;
+  padding: 12px 5%;
+  border-bottom: 1px solid #e5e7eb;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10000;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.dharma-header-container {
+  width: 100%;
+  max-width: 1600px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.dharma-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.dharma-logo-img {
+  width: 270px;
+  height: 65px;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.dharma-logo:hover .dharma-logo-img {
+  transform: scale(1.04);
+}
+
+/* =========================================
+   DESKTOP NAVIGATION
+========================================= */
+
+.dharma-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+.dharma-nav a {
+  text-decoration: none;
+  color: #172554;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.dharma-nav a:hover {
+  color: #22c55e;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   GET STARTED BUTTON
+========================================= */
+
+.dharma-header-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background: #14532d;
+  color: #ffffff;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.dharma-header-btn:hover {
+  background: #22c55e;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.25);
+}
+
+.mobile-header-btn {
+  display: none;
+}
+
+/* =========================================
+   HAMBURGER BUTTON
+========================================= */
+
+.dharma-menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border-radius: 6px;
+}
+
+.dharma-menu-toggle span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: #14532d;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Hamburger Animation */
+
+.dharma-menu-toggle.active span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.dharma-menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.dharma-menu-toggle.active span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .dharma-header {
+    padding: 10px 3%;
+  }
+
+  .dharma-logo-img {
+    width: 220px;
+    height: 60px;
+  }
+
+  .dharma-nav {
+    gap: 12px;
+  }
+
+  .dharma-nav a {
+    font-size: 12px;
+  }
+
+  .dharma-header-btn {
+    padding: 12px 15px;
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   MOBILE & SMALL TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .dharma-header {
+    padding: 8px 4%;
+  }
+
+  .dharma-header-container {
+    min-height: 60px;
+    justify-content: space-between;
+  }
+
+  .dharma-logo-img {
+    width: 210px;
+    height: 58px;
+  }
+
+  /* Show Hamburger */
+
+  .dharma-menu-toggle {
+    display: flex;
+    flex-shrink: 0;
+  }
+
+  /* Mobile Navigation */
+
+  .dharma-nav {
+    display: none;
+    position: absolute;
+    top: calc(100% + 9px);
+    left: -4.35%;
+    width: 108.7%;
+    background: #ffffff;
+    padding: 15px 5% 22px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.10);
+    border-top: 1px solid #e5e7eb;
+    max-height: calc(100vh - 85px);
+    overflow-y: auto;
+  }
+
+  .dharma-nav.open {
+    display: flex;
+    animation: menuSlideDown 0.25s ease;
+  }
+
+  .dharma-nav a {
+    display: block;
+    width: 100%;
+    padding: 13px 10px;
+    font-size: 15px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .dharma-nav a:hover {
+    background: #f5f8ff;
+    transform: none;
+    padding-left: 16px;
+  }
+
+  /* Hide Desktop Button */
+
+  .desktop-header-btn {
+    display: none;
+  }
+
+  /* Show Mobile Button */
+
+  .mobile-header-btn {
+    display: flex !important;
+    width: 100%;
+    margin-top: 15px;
+    padding: 14px;
+    color: #ffffff !important;
+    background: #14532d !important;
+    border-radius: 8px;
+    text-align: center;
+  }
+
+  .mobile-header-btn:hover {
+    background: #22c55e !important;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .dharma-header {
+    padding: 7px 4%;
+  }
+
+  .dharma-header-container {
+    min-height: 55px;
+    gap: 10px;
+  }
+
+  .dharma-logo-img {
+    width: 175px;
+    height: 52px;
+  }
+
+  .dharma-menu-toggle {
+    width: 42px;
+    height: 42px;
+  }
+
+  .dharma-nav {
+    left: -4.55%;
+    width: 109.1%;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 350px) {
+
+  .dharma-logo-img {
+    width: 145px;
+    height: 48px;
+  }
+
+  .dharma-header-container {
+    gap: 5px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.dharma-menu-toggle:focus-visible,
+.dharma-nav a:focus-visible,
+.dharma-header-btn:focus-visible,
+.dharma-logo:focus-visible {
+  outline: 3px solid #22c55e;
+  outline-offset: 4px;
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes menuSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .dharma-header *,
+  .dharma-header *::before,
+  .dharma-header *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

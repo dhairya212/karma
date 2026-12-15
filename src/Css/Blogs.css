@@ -1,0 +1,341 @@
+.blogs-container {
+  width: 100%;
+  overflow: hidden;
+  background: #f8fafc;
+}
+
+/* Blogs Hero */
+.blogs-hero {
+  background: linear-gradient(135deg, #166534, #22c55e);
+  color: white;
+  text-align: center;
+  padding: 30px 8%;
+}
+
+.blogs-hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.blogs-hero p {
+  font-size: 17px;
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+/* Blog Section */
+.blogs-section {
+  padding: 70px 8%;
+}
+
+.blogs-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.blogs-heading h2 {
+  font-size: 32px;
+  color: #166534;
+  margin-bottom: 10px;
+}
+
+.blogs-heading p {
+  color: #64748b;
+}
+
+/* Blog Cards */
+.blogs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.blog-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.blog-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.13);
+}
+
+.blog-image {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.blog-content {
+  padding: 22px;
+}
+
+.blog-category {
+  display: inline-block;
+  background: #dcfce7;
+  color: #1d4ed8;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.blog-date {
+  color: #64748b;
+  font-size: 13px;
+  margin: 14px 0 10px;
+}
+
+.blog-content h3 {
+  color: #166534;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.blog-description {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.blog-btn {
+  display: inline-block;
+  color: #22c55e;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.blog-btn:hover {
+  color: #166534;
+}
+
+/* Contact CTA */
+.blogs-cta {
+  background: #ecfdf5;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.blogs-cta h2 {
+  color: #166534;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.blogs-cta p {
+  color: #64748b;
+  margin-bottom: 22px;
+}
+
+.blog-contact-btn {
+  display: inline-block;
+  background: #22c55e;
+  color: white;
+  padding: 13px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.blog-contact-btn:hover {
+  background: #166534;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .blogs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .blogs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .blogs-hero h1 {
+    font-size: 30px;
+  }
+
+  .blogs-section {
+    padding: 45px 5%;
+  }
+}
+
+
+
+/* =========================================
+   BLOGS PAGE ANIMATIONS
+========================================= */
+
+/* HERO SECTION */
+
+.blogs-hero h1 {
+  animation: blogsFadeDown 1s ease both;
+}
+
+.blogs-hero p {
+  animation: blogsFadeUp 1s ease both;
+}
+
+/* BLOGS HEADING */
+
+.blogs-heading {
+  animation: blogsFadeUp 1s ease both;
+}
+
+/* BLOG CARDS */
+
+.blog-card {
+  animation: blogsFadeUp 0.8s ease both;
+  transition: transform 0.4s ease,
+              box-shadow 0.4s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(18, 52, 90, 0.15);
+}
+
+/* BLOG IMAGE ANIMATION */
+
+.blog-image {
+  transition: transform 0.5s ease;
+}
+
+.blog-card:hover .blog-image {
+  transform: scale(1.08);
+}
+
+/* BLOG CONTENT */
+
+.blog-content {
+  transition: all 0.3s ease;
+}
+
+/* BLOG CATEGORY */
+
+.blog-category {
+  transition: all 0.3s ease;
+}
+
+.blog-card:hover .blog-category {
+  background: #22c55e;
+  color: white;
+}
+
+/* BLOG TITLE */
+
+.blog-content h3 {
+  transition: color 0.3s ease;
+}
+
+.blog-card:hover .blog-content h3 {
+  color: #22c55e;
+}
+
+/* BLOG BUTTON */
+
+.blog-btn {
+  transition: all 0.3s ease;
+}
+
+.blog-btn:hover {
+  transform: translateX(6px);
+}
+
+/* CTA SECTION */
+
+.blogs-cta h2 {
+  animation: blogsFadeUp 1s ease both;
+}
+
+.blogs-cta p {
+  animation: blogsFadeUp 1.2s ease both;
+}
+
+/* CTA BUTTON */
+
+.blog-contact-btn {
+  transition: all 0.3s ease;
+}
+
+.blog-contact-btn:hover {
+  transform: translateY(-5px) scale(1.04);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* =========================================
+   KEYFRAMES
+========================================= */
+
+@keyframes blogsFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes blogsFadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .blogs-hero h1,
+  .blogs-hero p,
+  .blogs-heading,
+  .blog-card,
+  .blogs-cta h2,
+  .blogs-cta p {
+    animation: none !important;
+  }
+
+  .blog-card,
+  .blog-image,
+  .blog-category,
+  .blog-content h3,
+  .blog-btn,
+  .blog-contact-btn {
+    transition: none !important;
+  }
+}
+
+
+
+
+
+/* RESPONSIVE DESIGN FOR ALL DEVICES */
+
+@media (max-width: 1024px) {
+  /* Tablet and small laptop */
+}
+
+@media (max-width: 768px) {
+  /* Tablet and mobile */
+}
+
+@media (max-width: 480px) {
+  /* Small mobile devices */
+}

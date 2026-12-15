@@ -1,0 +1,159 @@
+/* FLOATING CONTACT CONTAINER */
+
+.floating-contact {
+  position: fixed;
+  right: 15px;
+  bottom: 25px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
+  z-index: 9999;
+}
+
+/* FLOATING ITEM */
+
+.floating-item {
+  position: relative;
+}
+
+/* COMMON BUTTON */
+
+.floating-btn {
+  width: 50px;
+  height: 50px;
+
+  border-radius: 50%;
+  border: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+
+  transition: all 0.3s ease;
+}
+
+/* BACK TO TOP */
+
+.back-to-top {
+  background: #f9a51a;
+}
+
+.back-to-top:hover {
+  transform: translateY(-5px);
+}
+
+/* CALL BUTTON */
+
+.call-btn {
+  background: #1769aa;
+  border: 2px solid #111827;
+}
+
+.call-btn:hover {
+  transform: scale(1.08);
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-btn {
+  background: #25d366;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.08);
+}
+
+/* CONTACT OPTIONS - CLICK POPUP */
+
+.contact-options {
+  position: absolute;
+  right: 65px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  min-width: 165px;
+
+  background: #ffffff;
+  padding: 12px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+
+  z-index: 10000;
+}
+
+/* CONTACT TITLE */
+
+.contact-options p {
+  margin: 0;
+  padding: 5px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  color: #14532d;
+}
+
+/* PHONE NUMBER LINKS */
+
+.contact-options a {
+  display: block;
+
+  padding: 9px 12px;
+
+  border-radius: 6px;
+
+  color: #14532d;
+  background: #f0fdf4;
+
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+.contact-options a:hover {
+  background: #16a34a;
+  color: white;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .floating-contact {
+    right: 10px;
+    bottom: 15px;
+    gap: 14px;
+  }
+
+  .floating-btn {
+    width: 58px;
+    height: 58px;
+  }
+
+  .floating-btn svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .contact-options {
+    right: 68px;
+    min-width: 155px;
+  }
+}

@@ -1,0 +1,320 @@
+
+/* MAIN SECTION */
+
+.emi-section {
+  padding: 80px 7%;
+  background: #f0fdf4;
+  min-height: 100vh;
+}
+
+/* HEADING */
+
+.emi-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 45px;
+}
+
+.emi-subtitle {
+  color: #16a34a;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.emi-heading h1 {
+  color: #14532d;
+  font-size: 38px;
+  margin: 12px 0;
+  font-weight: 700;
+}
+
+.emi-heading p {
+  color: #667085;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* MAIN CONTAINER */
+
+.emi-container {
+  max-width: 1100px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* INPUT CARD */
+
+.emi-input-card,
+.emi-result-card {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 15px;
+
+  box-shadow: 0 8px 30px rgba(18, 52, 90, 0.08);
+}
+
+.emi-input-card h2,
+.emi-result-header h2 {
+  color: #14532d;
+  font-size: 23px;
+  margin: 0 0 28px;
+}
+
+/* INPUT FIELDS */
+
+.emi-field {
+  margin-bottom: 23px;
+}
+
+.emi-field label {
+  display: block;
+  color: #344054;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.emi-field input {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 14px 15px;
+
+  border: 1px solid #dce4ef;
+  border-radius: 8px;
+
+  color: #14532d;
+  background: #ffffff;
+
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.emi-field input:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 133, 212, 0.1);
+}
+
+/* RESET BUTTON */
+
+.emi-reset-btn {
+  width: 100%;
+  padding: 14px;
+
+  background: #14532d;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.emi-reset-btn:hover {
+  background: #16a34a;
+}
+
+/* RESULT CARD */
+
+.emi-result-card {
+  border-top: 5px solid #16a34a;
+}
+
+.emi-result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.emi-result-header h2 {
+  margin-bottom: 25px;
+}
+
+.emi-result-header span {
+  color: #16a34a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* MAIN EMI RESULT */
+
+.emi-main-result {
+  background: #14532d;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.emi-main-result p {
+  color: #dce8f7;
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+.emi-main-result h1 {
+  color: #ffffff;
+  font-size: 32px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* RESULT DETAILS */
+
+.emi-result-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.emi-result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+
+  padding-bottom: 14px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.emi-result-item span {
+  color: #667085;
+  font-size: 14px;
+}
+
+.emi-result-item strong {
+  color: #14532d;
+  font-size: 15px;
+  text-align: right;
+}
+
+/* BREAKDOWN */
+
+.emi-breakdown {
+  margin-top: 28px;
+}
+
+.emi-breakdown h3 {
+  color: #14532d;
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.emi-progress-bar {
+  height: 13px;
+  display: flex;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #edf0f5;
+}
+
+.emi-principal-bar {
+  background: #14532d;
+  height: 100%;
+}
+
+.emi-interest-bar {
+  background: #16a34a;
+  height: 100%;
+}
+
+.emi-legend {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+  color: #667085;
+  font-size: 12px;
+}
+
+.principal-dot,
+.interest-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.principal-dot {
+  background: #14532d;
+}
+
+.interest-dot {
+  background: #16a34a;
+}
+
+/* ERROR */
+
+.emi-error {
+  color: #b42318;
+  background: #fff1f0;
+  padding: 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* DISCLAIMER */
+
+.emi-disclaimer {
+  max-width: 1100px;
+  margin: 25px auto 0;
+
+  padding: 18px;
+
+  background: #ffffff;
+  border-left: 4px solid #16a34a;
+  border-radius: 6px;
+
+  color: #667085;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .emi-container {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 600px) {
+  .emi-section {
+    padding: 55px 5%;
+  }
+
+  .emi-heading h1 {
+    font-size: 29px;
+  }
+
+  .emi-heading p {
+    font-size: 14px;
+  }
+
+  .emi-input-card,
+  .emi-result-card {
+    padding: 22px;
+  }
+
+  .emi-main-result h1 {
+    font-size: 26px;
+  }
+
+  .emi-result-header {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,310 @@
+.faqs-container {
+  width: 100%;
+  background: #f8fafc;
+  overflow: hidden;
+}
+
+/* Hero Section */
+.faqs-hero {
+  background: linear-gradient(135deg, #166534, #22c55e);
+  color: white;
+  text-align: center;
+  padding: 30px 8%;
+}
+
+.faqs-hero h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.faqs-hero p {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* FAQ Section */
+.faqs-section {
+  max-width: 900px;
+  margin: auto;
+  padding: 70px 20px;
+}
+
+.faqs-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.faqs-heading h2 {
+  color: #166534;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.faqs-heading p {
+  color: #64748b;
+}
+
+/* FAQ Items */
+.faqs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.faq-item {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.faq-question {
+  width: 100%;
+  border: none;
+  background: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  cursor: pointer;
+  color: #166534;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.faq-question:hover {
+  background: #f0fdf4;
+}
+
+.faq-icon {
+  color: #22c55e;
+  font-size: 25px;
+  margin-left: 15px;
+}
+
+.faq-answer {
+  padding: 0 20px 20px;
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* Contact Section */
+.faqs-contact {
+  background: #ecfdf5;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.faqs-contact h2 {
+  color: #166534;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.faqs-contact p {
+  color: #64748b;
+  margin-bottom: 22px;
+}
+
+.faqs-btn {
+  display: inline-block;
+  background: #22c55e;
+  color: white;
+  padding: 13px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.faqs-btn:hover {
+  background: #166534;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .faqs-hero h1 {
+    font-size: 29px;
+  }
+
+  .faqs-section {
+    padding: 45px 15px;
+  }
+
+  .faqs-heading h2 {
+    font-size: 25px;
+  }
+
+  .faq-question {
+    font-size: 15px;
+    padding: 16px;
+  }
+}
+
+
+
+/* =========================================
+   FAQS PAGE ANIMATIONS
+========================================= */
+
+/* HERO SECTION */
+
+.faqs-hero h1 {
+  animation: faqFadeDown 0.8s ease both;
+}
+
+.faqs-hero p {
+  animation: faqFadeUp 1s ease both;
+}
+
+/* FAQ HEADING */
+
+.faqs-heading {
+  animation: faqFadeUp 0.9s ease both;
+}
+
+/* FAQ ITEMS */
+
+.faq-item {
+  animation: faqFadeUp 0.7s ease both;
+  transition: transform 0.4s ease,
+              box-shadow 0.4s ease,
+              border-color 0.4s ease;
+}
+
+.faq-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(18, 52, 90, 0.1);
+  border-color: #22c55e;
+}
+
+/* FAQ QUESTION */
+
+.faq-question {
+  transition: background 0.3s ease,
+              color 0.3s ease;
+}
+
+.faq-question:hover {
+  color: #22c55e;
+}
+
+/* FAQ ICON */
+
+.faq-icon {
+  display: inline-block;
+  transition: transform 0.4s ease;
+}
+
+.faq-question:hover .faq-icon {
+  transform: scale(1.2);
+}
+
+/* FAQ ANSWER */
+
+.faq-answer {
+  animation: faqAnswerReveal 0.4s ease both;
+}
+
+/* CONTACT SECTION */
+
+.faqs-contact h2 {
+  animation: faqFadeUp 0.8s ease both;
+}
+
+.faqs-contact p {
+  animation: faqFadeUp 1s ease both;
+}
+
+/* CONTACT BUTTON */
+
+.faqs-btn {
+  transition: all 0.3s ease;
+}
+
+.faqs-btn:hover {
+  background: #166534;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.2);
+}
+
+/* =========================================
+   KEYFRAMES
+========================================= */
+
+@keyframes faqFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes faqFadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes faqAnswerReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .faqs-hero h1,
+  .faqs-hero p,
+  .faqs-heading,
+  .faq-item,
+  .faqs-contact h2,
+  .faqs-contact p,
+  .faq-answer {
+    animation: none !important;
+  }
+
+  .faq-item,
+  .faq-question,
+  .faq-icon,
+  .faqs-btn {
+    transition: none !important;
+  }
+}
+
+
+
+/* RESPONSIVE DESIGN FOR ALL DEVICES */
+
+@media (max-width: 1024px) {
+  /* Tablet and small laptop */
+}
+
+@media (max-width: 768px) {
+  /* Tablet and mobile */
+}
+
+@media (max-width: 480px) {
+  /* Small mobile devices */
+}
