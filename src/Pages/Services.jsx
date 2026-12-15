@@ -88,7 +88,7 @@ function Services() {
           <p>
             Explore financial planning, investment
             advisory, insurance coverage and mutual
-            fund information with Dharma Fin Solution.
+            fund information with  Karma Financial Solutions.
           </p>
 
           <Link to="/contact" className="services-hero-btn">
@@ -192,7 +192,7 @@ function Services() {
 
         <div className="benefits-content">
 
-          <span>WHY DHARMA FIN SOLUTION</span>
+          <span>WHY  Karma Financial Solutions</span>
 
           <h2>
             Helping You Make Informed Financial Decisions
@@ -237,7 +237,7 @@ function Services() {
         <h2>Ready to Explore Your Financial Options?</h2>
 
         <p>
-          Connect with Dharma Fin Solution
+          Connect with  Karma Financial Solutions
           to learn more about our services.
         </p>
 

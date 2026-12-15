@@ -1,10 +1,12 @@
+
 import React from "react";
 import { Link } from "react-router-dom";
 
 import {
-  FaFacebookF,
+  FaFacebook,
   FaInstagram,
-  FaLinkedinIn,
+  FaYoutube,
+  FaLinkedin,
   FaMapMarkerAlt,
   FaPhoneAlt,
   FaEnvelope,
@@ -18,13 +20,12 @@ import "../Css/Footer.css";
 function Footer() {
   return (
     <footer className="footer">
-
       <div className="footer-container">
 
         {/* Company Information */}
         <div className="footer-box">
           <h2 className="footer-logo">
-            Dharma <span>Fin Solution</span>
+            Karma <span>Financial Solutions</span>
           </h2>
 
           <p>
@@ -33,25 +34,53 @@ function Footer() {
             and mutual fund information.
           </p>
 
-          {/* Social Media */}
+          {/* Social Media - Original Brand Colors */}
           <div className="footer-social">
-            <a href="https://www.facebook.com/"
-              target="_blank" rel="noreferrer"
-              aria-label="Facebook">
-              <FaFacebookF />
+
+            {/* Facebook */}
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Facebook"
+              className="facebook"
+            >
+              <FaFacebook />
             </a>
 
-            <a href="https://www.instagram.com/"
-              target="_blank" rel="noreferrer"
-              aria-label="Instagram">
+            {/* Instagram */}
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Instagram"
+              className="instagram"
+            >
               <FaInstagram />
             </a>
 
-            <a href="https://www.linkedin.com/"
-              target="_blank" rel="noreferrer"
-              aria-label="LinkedIn">
-              <FaLinkedinIn />
+            {/* YouTube */}
+            <a
+              href="https://www.youtube.com/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="YouTube"
+              className="youtube"
+            >
+              <FaYoutube />
             </a>
+
+            {/* LinkedIn */}
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+              className="linkedin"
+            >
+              <FaLinkedin />
+            </a>
+
           </div>
         </div>
 
@@ -66,7 +95,7 @@ function Footer() {
             <li><Link to="/whychooseus"><FaArrowRight /> Why Choose Us</Link></li>
             <li><Link to="/blogs"><FaArrowRight /> Blogs</Link></li>
 
-            {/* EMI Calculator Link */}
+            {/* EMI Calculator */}
             <li>
               <Link to="/emi-calculator">
                 <FaCalculator /> EMI Calculator
@@ -95,17 +124,19 @@ function Footer() {
 
           <p>
             <FaMapMarkerAlt className="footer-icon" />
-            India
+            156, 1st Floor, C tower, K10 Atlantis,
+            Near Genda Circle, opp. Honest Restaurant,
+            Vadodara, Gujarat 390007
           </p>
 
           <p>
             <FaPhoneAlt className="footer-icon" />
-            9429424019, 7984384365
+            +91 81600 72383
           </p>
 
           <p>
             <FaEnvelope className="footer-icon" />
-            info@dharmafin.com
+            info@karmafinancial.in
           </p>
 
           <p>
@@ -118,13 +149,19 @@ function Footer() {
 
       {/* Footer Bottom */}
       <div className="footer-bottom">
-        <p>
-          © {new Date().getFullYear()} Dharma Fin Solution.
-          All Rights Reserved.
-        </p>
-
-        <p>Thank you for visiting our website.</p>
-      </div>
+  <p>
+    © {new Date().getFullYear()} Karma Financial Solutions |
+    Made with 🫶🏻 by{" "}
+    <a
+      href="https://techstrota.com/"
+      target="_blank"
+      rel="noreferrer"
+      className="techstrota-link"
+    >
+      Techstrota
+    </a>
+  </p>
+</div>
 
     </footer>
   );

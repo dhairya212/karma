@@ -117,7 +117,7 @@ function Contact() {
           <h2>Let's Connect</h2>
 
           <p>
-            Contact Dharma Fin Solution to learn
+            Contact  Karma Financial Solutions to learn
             more about our financial services.
           </p>
 

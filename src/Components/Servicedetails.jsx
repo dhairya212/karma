@@ -102,7 +102,7 @@ function ServiceDetails() {
         <h2>Need More Information?</h2>
 
         <p>
-          Connect with Dharma Fin Solution to learn
+          Connect with  Karma Financial Solutions to learn
           more about our {service.title} service.
         </p>
 
