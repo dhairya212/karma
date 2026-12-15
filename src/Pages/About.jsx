@@ -52,8 +52,8 @@ function About() {
           <span>ABOUT OUR COMPANY</span>
 
           <h1>
-            About Dharma
-            <strong> Fin Solution</strong>
+            About Karma
+            <strong> Financial Solution</strong>
           </h1>
 
           <p>
