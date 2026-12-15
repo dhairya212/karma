@@ -163,7 +163,7 @@ Date: ${new Date().toLocaleString("en-IN")}
 
             <div>
               <h3>Email Address</h3>
-              <p>dharmafinsolution@gmail.com</p>
+              <p>info@karmafinancial.in</p>
             </div>
           </div>
 
@@ -172,7 +172,7 @@ Date: ${new Date().toLocaleString("en-IN")}
 
             <div>
               <h3>Phone Number</h3>
-              <p>+91 9429424019, +91 9825098250</p>
+              <p>+91 8160072383</p>
             </div>
           </div>
 
