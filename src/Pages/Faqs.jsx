@@ -12,7 +12,7 @@ function Faqs() {
         "Financial planning helps you manage your income, expenses, savings, and investments to achieve your financial goals."
     },
     {
-      question: "What services does Dharma Fin Solution provide?",
+      question: "What services does  Karma Financial Solutions provide?",
       answer:
         "We provide financial planning, investment guidance, insurance-related assistance, and mutual fund information."
     },

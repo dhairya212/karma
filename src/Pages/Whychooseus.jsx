@@ -41,7 +41,7 @@ function Whychooseus() {
 
         <div className="why-hero-content">
 
-          <span>WHY CHOOSE DHARMA FIN SOLUTION</span>
+          <span>WHY CHOOSE  Karma Financial Solutions</span>
 
           <h1>
             Why Choose
@@ -51,7 +51,7 @@ function Whychooseus() {
           <p>
             Your financial journey deserves knowledge,
             transparency and reliable information.
-            Discover what makes Dharma Fin Solution
+            Discover what makes  Karma Financial Solutions
             a valuable destination for financial awareness.
           </p>
 
@@ -141,7 +141,7 @@ function Whychooseus() {
           </h2>
 
           <p>
-            At Dharma Fin Solution, we believe
+            At  Karma Financial Solutions, we believe
             that financial awareness is an important
             step towards making informed decisions.
           </p>

@@ -1,85 +1,104 @@
 
 /* =========================================
-   FOOTER MAIN
+   1. FOOTER MAIN SECTION
 ========================================= */
 
 .footer {
-  width: 100%;
-  background: #14532d;
-  color: white;
+  background: linear-gradient(
+    135deg,
+    #15131D 0%,
+    #064B3B 50%,
+    #00845B 100%
+  );
+  color: #FFFFFF;
   padding: 60px 8% 20px;
-  margin-top: auto;
+  width: 100%;
   overflow: hidden;
+  box-sizing: border-box;
+}
 
-  animation: footerFadeUp 1s ease both;
+.footer *,
+.footer *::before,
+.footer *::after {
+  box-sizing: border-box;
 }
 
 /* =========================================
-   FOOTER CONTAINER
+   2. FOOTER CONTAINER
 ========================================= */
 
 .footer-container {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
   gap: 40px;
-  max-width: 1300px;
-  margin: auto;
+  max-width: 1400px;
+  margin: 0 auto;
 }
 
 /* =========================================
-   FOOTER BOX
+   3. FOOTER BOX
 ========================================= */
 
 .footer-box {
-  animation: footerFadeUp 0.8s ease both;
-  transition: transform 0.4s ease;
-}
-
-.footer-box:hover {
-  transform: translateY(-5px);
-}
-
-.footer-box h2 {
-  font-size: 25px;
-  margin-bottom: 20px;
-  color: white;
-  transition: color 0.3s ease;
-}
-
-.footer-box h2:hover {
-  color: #4ade80;
-}
-
-.footer-box h2 span {
-  color: #4ade80;
-  transition: color 0.3s ease;
-}
-
-.footer-box h3 {
-  font-size: 19px;
-  margin-bottom: 22px;
-  color: #4ade80;
-  transition: all 0.3s ease;
-}
-
-.footer-box h3:hover {
-  color: #ffffff;
-  transform: translateX(5px);
-}
-
-.footer-box p {
-  color: #d0d9e5;
-  font-size: 14px;
-  line-height: 1.8;
-  margin-bottom: 12px;
-
   display: flex;
+  flex-direction: column;
   align-items: flex-start;
-  gap: 10px;
+  min-width: 0;
 }
 
 /* =========================================
-   FOOTER LINKS
+   4. FOOTER LOGO
+========================================= */
+
+.footer-logo {
+  color: #FFFFFF;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.footer-logo span {
+  display: block;
+  color: #A3D977;
+  font-size: 20px;
+}
+
+/* =========================================
+   5. FOOTER HEADINGS
+========================================= */
+
+.footer-box h3 {
+  color: #FFFFFF;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.footer-box h3::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 3px;
+  background: #5B8E2B;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+/* =========================================
+   6. FOOTER DESCRIPTION
+========================================= */
+
+.footer-box p {
+  color: #F1F5F3;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0 0 15px;
+}
+
+/* =========================================
+   7. FOOTER LINKS
 ========================================= */
 
 .footer-box ul {
@@ -93,142 +112,128 @@
 }
 
 .footer-box ul li a {
-  color: #d0d9e5;
+  color: #FFFFFF;
   text-decoration: none;
-  font-size: 14px;
-
+  font-size: 15px;
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-
   transition: all 0.3s ease;
 }
 
-.footer-box ul li a svg {
-  color: #4ade80;
-  font-size: 11px;
-  transition: transform 0.3s ease;
-}
-
 .footer-box ul li a:hover {
-  color: #4ade80;
-  padding-left: 8px;
-  transform: translateX(3px);
+  color: #A3D977;
+  transform: translateX(5px);
 }
 
-.footer-box ul li a:hover svg {
-  transform: translateX(4px);
+.footer-box ul li a svg {
+  margin-right: 8px;
+  font-size: 14px;
 }
 
 /* =========================================
-   SOCIAL LINKS / ICONS
+   8. CONTACT INFORMATION ICONS
+========================================= */
+
+.footer-icon {
+  color: #A3D977;
+  font-size: 18px;
+  margin-right: 10px;
+  min-width: 20px;
+}
+
+/* =========================================
+   9. SOCIAL MEDIA ICONS
 ========================================= */
 
 .footer-social {
   display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
+  align-items: center;
+  gap: 15px;
   margin-top: 20px;
+  flex-wrap: wrap;
 }
 
 .footer-social a {
   width: 42px;
   height: 42px;
-
-  background: rgba(255, 255, 255, 0.08);
-  color: white;
-
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-radius: 50%;
-
-  text-decoration: none;
-  font-size: 18px;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
+  background: transparent;
+  border-radius: 50%;
+  font-size: 25px;
+  text-decoration: none;
   transition: all 0.3s ease;
 }
+
+/* Instagram */
+
+.footer-social .instagram {
+  color: #E4405F;
+}
+
+/* YouTube */
+
+.footer-social .youtube {
+  color: #FF0000;
+}
+
+/* WhatsApp */
+
+.footer-social .whatsapp {
+  color: #25D366;
+}
+
+/* Social Hover */
 
 .footer-social a:hover {
-  background: #4ade80;
-  color: #ffffff;
-  border-color: #4ade80;
+  transform: translateY(-5px) scale(1.1);
+}
 
-  transform: translateY(-5px) scale(1.08);
-  box-shadow: 0 5px 15px rgba(66, 165, 245, 0.3);
+/* WhatsApp Hover */
+
+.footer-social .whatsapp:hover {
+  color: #128C7E;
 }
 
 /* =========================================
-   CONTACT INFORMATION ICONS
-========================================= */
-
-.footer-icon {
-  color: #4ade80;
-  font-size: 16px;
-
-  min-width: 18px;
-  margin-top: 5px;
-
-  transition: all 0.3s ease;
-}
-
-.footer-box p:hover .footer-icon {
-  color: #ffffff;
-  transform: scale(1.15);
-}
-
-/* =========================================
-   FOOTER BOTTOM
+   10. FOOTER BOTTOM
 ========================================= */
 
 .footer-bottom {
-  border-top: 1px solid #40546e;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
   margin-top: 45px;
-  padding-top: 22px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   text-align: center;
-
-  animation: footerFadeUp 1.2s ease both;
-  transition: border-color 0.3s ease;
-}
-
-.footer-bottom:hover {
-  border-color: #4ade80;
 }
 
 .footer-bottom p {
-  color: #c3d0df;
-  font-size: 13px;
-  margin-bottom: 8px;
+  color: #FFFFFF;
+  font-size: 14px;
+  margin: 0;
   line-height: 1.7;
 }
 
 /* =========================================
-   TABLET RESPONSIVE
+   11. RESPONSIVE - LAPTOP
 ========================================= */
 
-@media (max-width: 1024px) {
+@media (max-width: 1200px) {
   .footer {
     padding: 50px 5% 20px;
   }
 
   .footer-container {
     grid-template-columns: repeat(2, 1fr);
-    gap: 35px;
-  }
-
-  .footer-box h2 {
-    font-size: 23px;
-  }
-
-  .footer-box h3 {
-    font-size: 18px;
+    gap: 40px;
   }
 }
 
 /* =========================================
-   TABLET AND MOBILE
+   12. RESPONSIVE - TABLET
 ========================================= */
 
 @media (max-width: 768px) {
@@ -241,33 +246,42 @@
     gap: 30px;
   }
 
+  .footer-logo {
+    font-size: 24px;
+  }
+
+  .footer-logo span {
+    font-size: 18px;
+  }
+
+  .footer-box h3 {
+    font-size: 20px;
+  }
+
   .footer-box p {
-    font-size: 13px;
-    overflow-wrap: anywhere;
+    font-size: 14px;
   }
 
   .footer-box ul li a {
-    font-size: 13px;
+    font-size: 14px;
+  }
+
+  .footer-social {
+    gap: 12px;
   }
 
   .footer-social a {
-    width: 38px;
-    height: 38px;
-    font-size: 16px;
-  }
-
-  .footer-bottom {
-    margin-top: 35px;
+    font-size: 23px;
   }
 }
 
 /* =========================================
-   MOBILE RESPONSIVE
+   13. RESPONSIVE - MOBILE
 ========================================= */
 
 @media (max-width: 550px) {
   .footer {
-    padding: 45px 6% 20px;
+    padding: 40px 6% 20px;
   }
 
   .footer-container {
@@ -276,32 +290,32 @@
   }
 
   .footer-box {
-    text-align: center;
-  }
-
-  .footer-box p {
-    justify-content: center;
-  }
-
-  .footer-box ul li a {
-    justify-content: center;
-  }
-
-  .footer-social {
-    justify-content: center;
-  }
-
-  .footer-box h2 {
-    font-size: 23px;
+    width: 100%;
   }
 
   .footer-box h3 {
-    font-size: 18px;
+    font-size: 19px;
+    margin-bottom: 20px;
+  }
+
+  .footer-box p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .footer-social {
+    gap: 15px;
+  }
+
+  .footer-social a {
+    width: 38px;
+    height: 38px;
+    font-size: 22px;
   }
 
   .footer-bottom {
     margin-top: 30px;
-    padding-top: 20px;
+    padding-top: 15px;
   }
 
   .footer-bottom p {
@@ -310,7 +324,7 @@
 }
 
 /* =========================================
-   SMALL MOBILE DEVICES
+   14. RESPONSIVE - SMALL MOBILE
 ========================================= */
 
 @media (max-width: 480px) {
@@ -318,74 +332,49 @@
     padding: 35px 5% 15px;
   }
 
-  .footer-box h2 {
-    font-size: 21px;
+  .footer-logo {
+    font-size: 22px;
   }
 
-  .footer-box p {
-    font-size: 12px;
+  .footer-logo span {
+    font-size: 17px;
   }
 
-  .footer-box ul li a {
-    font-size: 12px;
-  }
-
-  .footer-social {
-    gap: 10px;
+  .footer-box h3 {
+    font-size: 18px;
   }
 
   .footer-social a {
     width: 36px;
     height: 36px;
-    font-size: 15px;
-  }
-
-  .footer-bottom p {
-    font-size: 11px;
+    font-size: 20px;
   }
 }
 
 /* =========================================
-   KEYFRAMES
-========================================= */
-
-@keyframes footerFadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* =========================================
-   ACCESSIBILITY
+   15. ACCESSIBILITY
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
-  .footer,
-  .footer-box,
-  .footer-bottom {
-    animation: none !important;
-  }
-
-  .footer-box,
-  .footer-box h2,
-  .footer-box h3,
-  .footer-box ul li a,
-  .footer-box ul li a svg,
   .footer-social a,
-  .footer-icon,
-  .footer-bottom {
-    transition: none !important;
+  .footer-box ul li a,
+  .techstrota-link {
+    transition: none;
   }
+}
 
-  .footer-box:hover,
-  .footer-box ul li a:hover,
-  .footer-social a:hover {
-    transform: none !important;
-  }
+/* =========================================
+   16. TECHSTROTA WEBSITE LINK
+========================================= */
+
+.techstrota-link {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.techstrota-link:hover {
+  color: #A3D977;
+  text-decoration: underline;
 }

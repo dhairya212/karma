@@ -32,7 +32,7 @@ function Home() {
           </h1>
 
           <p>
-            Welcome to Dharma Fin Solution. We help you
+            Welcome to  Karma Financial Solutions. We help you
             understand financial planning, investment
             opportunities, insurance and mutual funds.
             Take the next step towards your financial goals.
@@ -106,7 +106,7 @@ function Home() {
 
           <span>ABOUT OUR COMPANY</span>
 
-          <h2>Welcome to Dharma Fin Solution</h2>
+          <h2>Welcome to  Karma Financial Solutions</h2>
 
           <p>
             Your trusted destination for understanding
@@ -239,7 +239,7 @@ function Home() {
         <h2>Ready to Plan Your Financial Future?</h2>
 
         <p>
-          Connect with Dharma Fin Solution and explore
+          Connect with  Karma Financial Solutions and explore
           financial options that match your goals.
         </p>
 

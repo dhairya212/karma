@@ -21,8 +21,8 @@ function Header() {
           onClick={closeMenu}
         >
           <img
-            src="/logo2222.jpg.webp"
-            alt="Dharma Fin Solution Logo"
+            src="/karma.jpg"
+            alt=" Karma Financial Solutions Logo"
             className="dharma-logo-img"
           />
         </Link>

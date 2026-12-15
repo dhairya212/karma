@@ -1,4 +1,3 @@
-
 /* =========================================
    MAIN CONTAINER
 ========================================= */
@@ -20,7 +19,7 @@
 ========================================= */
 
 .contact-hero {
-  background: linear-gradient(120deg, #166534, #16a34a);
+  background: linear-gradient(120deg, #14532d, #16a34a);
   color: white;
   text-align: center;
   padding: 45px 8%;
@@ -43,7 +42,7 @@
 .contact-hero p {
   font-size: 16px;
   line-height: 1.8;
-  color: #e0edff;
+  color: #e0f2e8;
   max-width: 700px;
   margin: 0 auto;
   animation: contactFadeUp 1.2s ease both;
@@ -57,7 +56,7 @@
   display: grid;
   grid-template-columns: 1fr 1.3fr;
   gap: 50px;
-  padding: 80px 8%;
+  padding: 70px 8%;
   background: #f0fdf4;
   align-items: start;
 }
@@ -104,7 +103,7 @@
 .contact-icon {
   width: 55px;
   height: 55px;
-  background: #e0efff;
+  background: #dcfce7;
   border-radius: 10px;
 
   display: flex;
@@ -119,8 +118,8 @@
 
 .contact-item:hover .contact-icon {
   transform: scale(1.12) rotate(5deg);
-  background: #c8e4ff;
-  box-shadow: 0 8px 20px rgba(18, 52, 90, 0.12);
+  background: #bbf7d0;
+  box-shadow: 0 8px 20px rgba(20, 83, 45, 0.12);
 }
 
 .contact-item h3 {
@@ -146,16 +145,15 @@
   padding: 35px;
   border-radius: 15px;
 
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+  box-shadow: 0 8px 30px rgba(20, 83, 45, 0.08);
 
   animation: contactSlideRight 1s ease both;
 
-  transition: transform 0.4s ease,
-              box-shadow 0.4s ease;
+  transition: box-shadow 0.4s ease;
 }
 
 .contact-form-box:hover {
-  box-shadow: 0 15px 40px rgba(18, 52, 90, 0.12);
+  box-shadow: 0 15px 40px rgba(20, 83, 45, 0.13);
 }
 
 .contact-form-box h2 {
@@ -180,7 +178,7 @@
   gap: 12px;
 }
 
-.contact-form-box label {
+.contact-form-box form > label {
   color: #14532d;
   font-weight: 600;
   font-size: 14px;
@@ -188,11 +186,10 @@
 }
 
 /* =========================================
-   INPUT, SELECT, TEXTAREA
+   INPUT AND TEXTAREA
 ========================================= */
 
-.contact-form-box input,
-.contact-form-box select,
+.contact-form-box input:not([type="checkbox"]),
 .contact-form-box textarea {
   width: 100%;
   padding: 13px 15px;
@@ -222,30 +219,106 @@
 
 /* INPUT FOCUS */
 
-.contact-form-box input:focus,
-.contact-form-box select:focus,
+.contact-form-box input:not([type="checkbox"]):focus,
 .contact-form-box textarea:focus {
   transform: translateY(-2px);
-
   border-color: #16a34a;
-
-  box-shadow: 0 5px 15px rgba(22, 118, 197, 0.15);
+  box-shadow: 0 5px 15px rgba(22, 163, 74, 0.15);
 }
 
 /* =========================================
-   SERVICES DROPDOWN
+   PHONE COUNTER
 ========================================= */
 
-.contact-form-box select {
-  cursor: pointer;
-  appearance: auto;
-  min-height: 48px;
+.phone-counter {
+  display: block;
+  text-align: right;
+  font-size: 12px;
+  color: #64748b;
+  margin-top: -5px;
 }
 
-.contact-form-box select option {
-  background: white;
+/* =========================================
+   MULTIPLE SERVICE CHECKBOX GROUP
+========================================= */
+
+.service-checkbox-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 8px 0 5px;
+}
+
+/* SERVICE CHECKBOX ITEM */
+
+.contact-form-box .service-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 13px 12px;
+
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  margin: 0;
+
   color: #14532d;
-  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+
+  transition: all 0.3s ease;
+}
+
+.contact-form-box .service-checkbox:hover {
+  background: #dcfce7;
+  border-color: #16a34a;
+  transform: translateY(-2px);
+}
+
+/* CHECKBOX INPUT */
+
+.contact-form-box .service-checkbox input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+
+  margin: 0;
+
+  accent-color: #15803d;
+
+  cursor: pointer;
+
+  flex-shrink: 0;
+}
+
+/* CHECKED SERVICE */
+
+.contact-form-box .service-checkbox:has(input:checked) {
+  background: #dcfce7;
+  border-color: #15803d;
+  box-shadow: 0 3px 10px rgba(21, 128, 61, 0.08);
+}
+
+/* SERVICE TEXT */
+
+.contact-form-box .service-checkbox span {
+  color: #14532d;
+  line-height: 1.5;
+}
+
+/* =========================================
+   SERVICE COUNTER
+========================================= */
+
+.service-counter {
+  display: block;
+  font-size: 12px;
+  color: #15803d;
+  font-weight: 600;
+  margin-bottom: 10px;
 }
 
 /* =========================================
@@ -259,17 +332,17 @@
 }
 
 /* =========================================
-   SEND MESSAGE BUTTON
+   WHATSAPP SEND MESSAGE BUTTON
 ========================================= */
 
 .contact-form-box form button {
-  margin-top: 12px;
+  margin-top: 15px;
   padding: 15px;
 
   border: none;
-  border-radius: 7px;
+  border-radius: 8px;
 
-  background: #15803d;
+  background: linear-gradient(135deg, #15803d, #16a34a);
   color: #ffffff;
 
   font-size: 16px;
@@ -283,16 +356,16 @@
 .contact-form-box form button:hover {
   transform: translateY(-4px);
 
-  background: #166534;
+  background: linear-gradient(135deg, #14532d, #15803d);
 
-  box-shadow: 0 8px 20px rgba(18, 52, 90, 0.2);
+  box-shadow: 0 8px 20px rgba(21, 128, 61, 0.25);
 }
 
 .contact-form-box form button:active {
   transform: scale(0.97);
 }
 
-/* DISABLED / LOADING BUTTON */
+/* DISABLED BUTTON */
 
 .contact-form-box form button:disabled {
   opacity: 0.7;
@@ -302,7 +375,7 @@
 }
 
 /* =========================================
-   EMAILJS STATUS MESSAGE
+   SUCCESS AND ERROR STATUS MESSAGE
 ========================================= */
 
 .contact-status {
@@ -456,6 +529,10 @@
     height: 48px;
     font-size: 22px;
   }
+
+  .service-checkbox-group {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 /* =========================================
@@ -488,8 +565,7 @@
     font-size: 22px;
   }
 
-  .contact-form-box input,
-  .contact-form-box select,
+  .contact-form-box input:not([type="checkbox"]),
   .contact-form-box textarea {
     font-size: 14px;
     padding: 12px;
@@ -506,6 +582,15 @@
 
   .contact-item p {
     font-size: 13px;
+  }
+
+  .service-checkbox-group {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .contact-form-box .service-checkbox {
+    padding: 12px;
   }
 }
 
@@ -528,9 +613,9 @@
   .contact-icon,
   .contact-form-box,
   .contact-form-box input,
-  .contact-form-box select,
   .contact-form-box textarea,
-  .contact-form-box button {
+  .contact-form-box button,
+  .service-checkbox {
     transition: none !important;
   }
 }

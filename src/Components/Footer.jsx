@@ -1,10 +1,11 @@
+
 import React from "react";
 import { Link } from "react-router-dom";
 
 import {
-  FaFacebookF,
   FaInstagram,
-  FaLinkedinIn,
+  FaYoutube,
+  FaWhatsapp,
   FaMapMarkerAlt,
   FaPhoneAlt,
   FaEnvelope,
@@ -18,40 +19,60 @@ import "../Css/Footer.css";
 function Footer() {
   return (
     <footer className="footer">
-
       <div className="footer-container">
 
         {/* Company Information */}
         <div className="footer-box">
           <h2 className="footer-logo">
-            Dharma <span>Fin Solution</span>
+            Karma <span>Financial Solutions</span>
           </h2>
 
           <p>
-            Your trusted destination for financial
-            planning, investment guidance, insurance
-            and mutual fund information.
+            At Karma Financial Solutions, we deliver insightful market research
+            and strategic financial guidance to help you make confident,
+            data-driven decisions.
+
+            We follow strict regulatory standards and prioritize transparency,
+            integrity, and personalized service—so you always receive the
+            support you can trust.
           </p>
 
           {/* Social Media */}
           <div className="footer-social">
-            <a href="https://www.facebook.com/"
-              target="_blank" rel="noreferrer"
-              aria-label="Facebook">
-              <FaFacebookF />
-            </a>
 
-            <a href="https://www.instagram.com/"
-              target="_blank" rel="noreferrer"
-              aria-label="Instagram">
+            {/* Instagram */}
+            <a
+              href="https://www.instagram.com/karmfinancial?igsh=MXRiejJqd3VzMWt0bQ%3D%3D"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Instagram"
+              className="instagram"
+            >
               <FaInstagram />
             </a>
 
-            <a href="https://www.linkedin.com/"
-              target="_blank" rel="noreferrer"
-              aria-label="LinkedIn">
-              <FaLinkedinIn />
+            {/* YouTube */}
+            <a
+              href="https://www.youtube.com/@stockmovein?si=2dA8V_h7mxcPzds6"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="YouTube"
+              className="youtube"
+            >
+              <FaYoutube />
             </a>
+
+            {/* WhatsApp */}
+            <a
+              href="https://wa.me/918160072383"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="WhatsApp"
+              className="whatsapp"
+            >
+              <FaWhatsapp />
+            </a>
+
           </div>
         </div>
 
@@ -66,7 +87,7 @@ function Footer() {
             <li><Link to="/whychooseus"><FaArrowRight /> Why Choose Us</Link></li>
             <li><Link to="/blogs"><FaArrowRight /> Blogs</Link></li>
 
-            {/* EMI Calculator Link */}
+            {/* EMI Calculator */}
             <li>
               <Link to="/emi-calculator">
                 <FaCalculator /> EMI Calculator
@@ -95,17 +116,19 @@ function Footer() {
 
           <p>
             <FaMapMarkerAlt className="footer-icon" />
-            India
+            156, 1st Floor, C tower, K10 Atlantis,
+            Near Genda Circle, opp. Honest Restaurant,
+            Vadodara, Gujarat 390007
           </p>
 
           <p>
             <FaPhoneAlt className="footer-icon" />
-            9429424019, 7984384365
+            +91 81600 72383
           </p>
 
           <p>
             <FaEnvelope className="footer-icon" />
-            info@dharmafin.com
+            info@karmafinancial.in
           </p>
 
           <p>
@@ -119,11 +142,17 @@ function Footer() {
       {/* Footer Bottom */}
       <div className="footer-bottom">
         <p>
-          © {new Date().getFullYear()} Dharma Fin Solution.
-          All Rights Reserved.
+          © {new Date().getFullYear()} Karma Financial Solutions |
+          Made with 🫶🏻 by{" "}
+          <a
+            href="https://techstrota.com/"
+            target="_blank"
+            rel="noreferrer"
+            className="techstrota-link"
+          >
+            Techstrota
+          </a>
         </p>
-
-        <p>Thank you for visiting our website.</p>
       </div>
 
     </footer>
