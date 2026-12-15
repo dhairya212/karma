@@ -1,28 +1,23 @@
-
 import React, { useState } from "react";
-import emailjs from "@emailjs/browser";
 import "../Css/Contact.css";
 
 function Contact() {
-
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     phone: "",
-    service: "",
+    service: [],
     message: ""
   });
 
-  const [loading, setLoading] = useState(false);
   const [statusMessage, setStatusMessage] = useState("");
   const [statusType, setStatusType] = useState("");
 
-  // EmailJS Configuration
-  const SERVICE_ID = "service_qab86ep";
-  const TEMPLATE_ID = "template_bc4fe2q";
-  const PUBLIC_KEY = "I6kCugVyEOQ74HWjR";
+  // WhatsApp Number
+  // Country code + number without "+" or spaces
+  const WHATSAPP_NUMBER = "919429424019";
 
-  // Handle Input Changes
+  // Handle Normal Input Changes
   const handleChange = (e) => {
     setFormData({
       ...formData,
@@ -30,69 +25,104 @@ function Contact() {
     });
   };
 
-  // Send Message to Gmail
-  const handleSubmit = async (e) => {
+  // Handle Phone Number Changes
+  const handlePhoneChange = (e) => {
+    const value = e.target.value
+      .replace(/\D/g, "")
+      .slice(0, 10);
+
+    setFormData({
+      ...formData,
+      phone: value
+    });
+  };
+
+  // Handle Multiple Service Selection
+  const handleServiceChange = (e) => {
+    const { value, checked } = e.target;
+
+    setFormData((prev) => ({
+      ...prev,
+      service: checked
+        ? [...prev.service, value]
+        : prev.service.filter((item) => item !== value)
+    }));
+  };
+
+  // Handle Form Submit - WhatsApp Only
+  const handleSubmit = (e) => {
     e.preventDefault();
 
-    setLoading(true);
     setStatusMessage("");
     setStatusType("");
 
-    // EmailJS Template Parameters
-    const templateParams = {
-      name: formData.name,
-      email: formData.email,
-      phone: formData.phone,
-      title: formData.service,
-      service: formData.service,
-      message: formData.message,
-      time: new Date().toLocaleString("en-IN")
-    };
-
-    try {
-      const response = await emailjs.send(
-        SERVICE_ID,
-        TEMPLATE_ID,
-        templateParams,
-        PUBLIC_KEY
-      );
-
-      if (response.status === 200) {
-        setStatusType("success");
-
-        setStatusMessage(
-          "Thank you! Your message has been sent successfully."
-        );
-
-        // Reset Form
-        setFormData({
-          name: "",
-          email: "",
-          phone: "",
-          service: "",
-          message: ""
-        });
-      }
-
-    } catch (error) {
-      console.error("EmailJS Error:", error);
-
+    // Phone Number Validation
+    if (!/^[6-9]\d{9}$/.test(formData.phone)) {
       setStatusType("error");
-
       setStatusMessage(
-        "Message could not be sent. Please try again later."
+        "Please enter a valid 10-digit Indian mobile number starting with 6, 7, 8, or 9."
       );
-
-    } finally {
-      setLoading(false);
+      return;
     }
+
+    // Service Validation
+    if (formData.service.length === 0) {
+      setStatusType("error");
+      setStatusMessage(
+        "Please select at least one service."
+      );
+      return;
+    }
+
+    // Selected Services
+    const selectedServices = formData.service.join(", ");
+
+    // WhatsApp Message
+    const whatsappMessage = `
+New Contact Form Enquiry
+
+Name: ${formData.name}
+Email: ${formData.email}
+Phone: ${formData.phone}
+
+Selected Services:
+${selectedServices}
+
+Message:
+${formData.message}
+
+Date: ${new Date().toLocaleString("en-IN")}
+    `;
+
+    // Encode WhatsApp Message
+    const encodedMessage = encodeURIComponent(whatsappMessage);
+
+    // WhatsApp URL
+    const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
+
+    // Open WhatsApp
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
+
+    // Success Message
+    setStatusType("success");
+    setStatusMessage(
+      "WhatsApp opened successfully! Please click Send in WhatsApp to submit your message."
+    );
+
+    // Reset Form
+    setFormData({
+      name: "",
+      email: "",
+      phone: "",
+      service: [],
+      message: ""
+    });
   };
 
   return (
     <div className="contact-container">
 
       {/* HERO SECTION */}
-
       <section className="contact-hero">
 
         <span>GET IN TOUCH</span>
@@ -107,17 +137,15 @@ function Contact() {
       </section>
 
       {/* CONTACT SECTION */}
-
       <section className="contact-section">
 
         {/* CONTACT INFORMATION */}
-
         <div className="contact-info">
 
           <h2>Let's Connect</h2>
 
           <p>
-            Contact  Karma Financial Solutions to learn
+            Contact Dharma Fin Solution to learn
             more about our financial services.
           </p>
 
@@ -135,7 +163,7 @@ function Contact() {
 
             <div>
               <h3>Email Address</h3>
-              <p>info@karmafinancial.in</p>
+              <p>dharmafinsolution@gmail.com</p>
             </div>
           </div>
 
@@ -144,7 +172,7 @@ function Contact() {
 
             <div>
               <h3>Phone Number</h3>
-              <p>+91 8160072383</p>
+              <p>+91 9429424019, +91 9825098250</p>
             </div>
           </div>
 
@@ -160,7 +188,6 @@ function Contact() {
         </div>
 
         {/* CONTACT FORM */}
-
         <div className="contact-form-box">
 
           <h2>Send Us a Message</h2>
@@ -173,7 +200,6 @@ function Contact() {
           <form onSubmit={handleSubmit}>
 
             {/* NAME */}
-
             <label>Your Name</label>
 
             <input
@@ -186,7 +212,6 @@ function Contact() {
             />
 
             {/* EMAIL */}
-
             <label>Email Address</label>
 
             <input
@@ -199,50 +224,63 @@ function Contact() {
             />
 
             {/* PHONE */}
-
             <label>Phone Number</label>
 
             <input
               type="tel"
               name="phone"
-              placeholder="Enter your phone number"
+              placeholder="Enter 10 digit phone number"
               value={formData.phone}
-              onChange={handleChange}
+              onChange={handlePhoneChange}
+              minLength={10}
+              maxLength={10}
+              pattern="[6-9][0-9]{9}"
+              inputMode="numeric"
+              title="Please enter a valid 10-digit Indian mobile number"
               required
             />
 
-            {/* SERVICES DROPDOWN */}
+            <small className="phone-counter">
+              {formData.phone.length}/10 digits
+            </small>
 
-            <label>Select Service</label>
+            {/* MULTIPLE SERVICE CHECKBOXES */}
+            <label>Select Services</label>
 
-            <select
-              name="service"
-              value={formData.service}
-              onChange={handleChange}
-              required
-            >
-              <option value="">Choose a Service</option>
+            <div className="service-checkbox-group">
 
-              <option value="Financial Planning">
-                Financial Planning
-              </option>
+              {[
+                "Financial Planning",
+                "Investment Advisory",
+                "Insurance Coverage",
+                "Mutual Funds"
+              ].map((service) => (
 
-              <option value="Investment Advisory">
-                Investment Advisory
-              </option>
+                <label
+                  className="service-checkbox"
+                  key={service}
+                >
 
-              <option value="Insurance Coverage">
-                Insurance Coverage
-              </option>
+                  <input
+                    type="checkbox"
+                    value={service}
+                    checked={formData.service.includes(service)}
+                    onChange={handleServiceChange}
+                  />
 
-              <option value="Mutual Funds">
-                Mutual Funds
-              </option>
+                  <span>{service}</span>
 
-            </select>
+                </label>
+
+              ))}
+
+            </div>
+
+            <small className="service-counter">
+              {formData.service.length} service(s) selected
+            </small>
 
             {/* MESSAGE */}
-
             <label>Your Message</label>
 
             <textarea
@@ -254,8 +292,7 @@ function Contact() {
               required
             />
 
-            {/* SUCCESS OR ERROR MESSAGE */}
-
+            {/* STATUS MESSAGE */}
             {statusMessage && (
               <div className={`contact-status ${statusType}`}>
                 {statusMessage}
@@ -263,14 +300,8 @@ function Contact() {
             )}
 
             {/* SEND BUTTON */}
-
-            <button
-              type="submit"
-              disabled={loading}
-            >
-              {loading
-                ? "Sending Message..."
-                : "Send Message →"}
+            <button type="submit">
+              Send Message via WhatsApp →
             </button>
 
           </form>
