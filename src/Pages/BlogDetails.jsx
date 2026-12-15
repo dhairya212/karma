@@ -1,74 +1,45 @@
-
-import React from "react";
+import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
-import "../Css/BlogDetails.css";
-import blogs from "../Data/Blogsdata";
+import axios from "axios";
 
 function BlogDetails() {
-  const { id } = useParams();
+  const { slug } = useParams();
+  const [post, setPost] = useState(null);
+  const [loading, setLoading] = useState(true);
 
-  // Find the specific blog using its ID
-  const blog = blogs.find((item) => item.id === Number(id));
+  useEffect(() => {
+    axios
+      .get(`https://admin.karmafinancial.in/api/blog-posts/${slug}`)
+      .then((res) => setPost(res.data))
+      .catch((err) => console.error(err))
+      .finally(() => setLoading(false));
+  }, [slug]);
 
-  // If blog does not exist
-  if (!blog) {
-    return (
-      <div className="blog-not-found">
-        <h2>Blog Not Found</h2>
-        <Link to="/blogs">Back to Blogs</Link>
-      </div>
-    );
-  }
+  if (loading) return <p>Loading...</p>;
+  if (!post) return <p>Post not found.</p>;
 
   return (
-    <div className="blog-details-container">
-
-      {/* BLOG HERO */}
-      <section className="blog-details-hero">
-        <span className="blog-details-category">
-          {blog.category}
-        </span>
-
-        <h1>{blog.title}</h1>
-
-        <p className="blog-details-date">
-          Published on {blog.date}
-        </p>
-      </section>
-
-      {/* BLOG IMAGE */}
-      <div className="blog-details-image-container">
+    <div className="container mx-auto p-6">
+      <Link to="/" className="text-blue-500 hover:underline">
+        ← Back to Blog
+      </Link>
+      <h1 className="text-3xl font-bold mt-4">{post.title}</h1>
+      {post.thumbnail && (
         <img
-          src={blog.image}
-          alt={blog.title}
-          className="blog-details-image"
+          src={`https://admin.karmafinancial.in/storage/${post.thumbnail}`}
+          alt={post.title}
+          width="1100"
+          height="500"
+          className="mt-4 rounded"
         />
-      </div>
-
-      {/* BLOG FULL CONTENT */}
-      <section className="blog-details-content">
-
-        <h2>Introduction</h2>
-        <p>{blog.description}</p>
-
-        <div className="blog-full-description">
-          {blog.details.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
-          ))}
-        </div>
-
-        <div className="blog-details-conclusion">
-          <h2>Conclusion</h2>
-          <p>{blog.conclusion}</p>
-        </div>
-
-        {/* BACK BUTTON */}
-        <Link to="/blogs" className="blog-back-btn">
-          ← Back to Blogs
-        </Link>
-
-      </section>
-
+      )}
+      <p className="text-gray-500 mt-2">
+        Published on {new Date(post.published_at).toLocaleDateString()}
+      </p>
+      <div
+        className="mt-4 prose"
+        dangerouslySetInnerHTML={{ __html: post.content }}
+      />
     </div>
   );
 }
