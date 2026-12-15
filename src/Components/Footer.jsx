@@ -29,9 +29,9 @@ function Footer() {
           </h2>
 
           <p>
-            Your trusted destination for financial
-            planning, investment guidance, insurance
-            and mutual fund information.
+            At Karma Financial Solutions, we deliver insightful market research and strategic financial guidance to help you make confident, data-driven decisions.
+
+We follow strict regulatory standards and prioritize transparency, integrity, and personalized service—so you always receive the support you can trust.
           </p>
 
           {/* Social Media - Original Brand Colors */}
