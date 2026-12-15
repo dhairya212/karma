@@ -1,3 +1,4 @@
+
 /* =========================
    ABOUT MAIN CONTAINER
 ========================= */
@@ -16,8 +17,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 50px;
-  padding: 90px 8%;
-  min-height: 500px;
+  padding: 45px 8%;
+  min-height: 400px;
   background: linear-gradient(120deg, #f0fdf4, #ffffff);
 }
 
@@ -62,11 +63,13 @@
   padding: 14px 28px;
   border-radius: 6px;
   font-weight: bold;
-  transition: 0.3s;
+  transition: all 0.3s ease;
 }
 
 .about-btn:hover {
   background: #166534;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(18, 52, 90, 0.2);
 }
 
 /* =========================
@@ -81,11 +84,13 @@
   border-radius: 18px;
   text-align: center;
   box-shadow: 0 15px 40px rgba(18, 52, 90, 0.12);
+  animation: aboutSlideRight 1s ease both;
 }
 
 .about-card-icon {
   font-size: 65px;
   margin-bottom: 20px;
+  animation: aboutFloat 3s ease-in-out infinite;
 }
 
 .about-hero-card h2 {
@@ -139,11 +144,18 @@
   text-align: center;
   padding: 30px;
   color: white;
+  animation: aboutZoom 1s ease both;
+  transition: transform 0.4s ease;
+}
+
+.about-intro-image:hover {
+  transform: scale(1.03);
 }
 
 .intro-icon {
   font-size: 75px;
   margin-bottom: 20px;
+  animation: aboutFloat 3s ease-in-out infinite;
 }
 
 .about-intro-image h2 {
@@ -157,6 +169,7 @@
 
 .about-intro-content {
   flex: 1;
+  animation: aboutSlideRight 1s ease both;
 }
 
 .about-intro-content h2 {
@@ -198,11 +211,23 @@
   border-radius: 15px;
   text-align: center;
   box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+  animation: aboutFadeUp 0.8s ease both;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.mission-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(18, 52, 90, 0.12);
 }
 
 .mission-icon {
   font-size: 50px;
   margin-bottom: 20px;
+  transition: transform 0.4s ease;
+}
+
+.mission-card:hover .mission-icon {
+  transform: scale(1.15) rotate(5deg);
 }
 
 .mission-card h2 {
@@ -227,6 +252,7 @@
   text-align: center;
   max-width: 700px;
   margin: 0 auto 45px;
+  animation: aboutFadeUp 1s ease both;
 }
 
 .about-heading h2 {
@@ -251,17 +277,23 @@
   padding: 30px 20px;
   border-radius: 12px;
   text-align: center;
-  transition: 0.3s;
+  animation: aboutFadeUp 0.8s ease both;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
 .value-card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 10px 25px rgba(18, 52, 90, 0.1);
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 12px 28px rgba(18, 52, 90, 0.13);
 }
 
 .value-icon {
   font-size: 45px;
   margin-bottom: 20px;
+  transition: transform 0.4s ease;
+}
+
+.value-card:hover .value-icon {
+  transform: scale(1.15) rotate(8deg);
 }
 
 .value-card h3 {
@@ -289,6 +321,7 @@
 
 .about-why-content {
   flex: 1;
+  animation: aboutSlideLeft 1s ease both;
 }
 
 .about-why-content h2 {
@@ -334,11 +367,19 @@
   text-align: center;
   padding: 35px;
   color: white;
+  animation: aboutZoom 1s ease both;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.about-why-image:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(18, 52, 90, 0.2);
 }
 
 .why-icon {
   font-size: 70px;
   margin-bottom: 20px;
+  animation: aboutFloat 3s ease-in-out infinite;
 }
 
 .about-why-image h2 {
@@ -364,12 +405,14 @@
 .about-cta h2 {
   font-size: 34px;
   margin-bottom: 18px;
+  animation: aboutFadeUp 1s ease both;
 }
 
 .about-cta p {
   color: #dcfce7;
   margin-bottom: 28px;
   line-height: 1.8;
+  animation: aboutFadeUp 1s ease both;
 }
 
 .about-cta-btn {
@@ -380,10 +423,13 @@
   border-radius: 6px;
   text-decoration: none;
   font-weight: bold;
+  transition: all 0.3s ease;
 }
 
 .about-cta-btn:hover {
   background: #dcfce7;
+  transform: translateY(-5px) scale(1.04);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 /* =========================
@@ -391,7 +437,6 @@
 ========================= */
 
 @media (max-width: 900px) {
-
   .about-hero,
   .about-intro,
   .about-why {
@@ -410,7 +455,6 @@
   .about-why-image {
     width: 100%;
   }
-
 }
 
 /* =========================
@@ -418,13 +462,22 @@
 ========================= */
 
 @media (max-width: 550px) {
-
   .about-hero {
-    padding: 60px 6%;
+    padding: 35px 6%;
+    min-height: auto;
+    gap: 30px;
   }
 
   .about-hero-content h1 {
     font-size: 35px;
+  }
+
+  .about-hero-content p {
+    font-size: 15px;
+  }
+
+  .about-hero-card {
+    padding: 30px 20px;
   }
 
   .about-intro {
@@ -465,6 +518,10 @@
     font-size: 28px;
   }
 
+  .about-why-image {
+    padding: 25px;
+  }
+
   .about-cta {
     padding: 55px 6%;
   }
@@ -472,154 +529,11 @@
   .about-cta h2 {
     font-size: 27px;
   }
-
 }
 
-
-/* =================================
-   ABOUT PAGE ANIMATIONS
-================================= */
-
-/* HERO SECTION */
-
-.about-hero-content {
-  animation: aboutSlideLeft 1s ease both;
-}
-
-.about-hero-card {
-  animation: aboutSlideRight 1s ease both;
-}
-
-/* HERO CARD ICON */
-
-.about-card-icon {
-  animation: aboutFloat 3s ease-in-out infinite;
-}
-
-/* ABOUT BUTTON */
-
-.about-btn {
-  transition: all 0.3s ease;
-}
-
-.about-btn:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(18, 52, 90, 0.2);
-}
-
-/* INTRO SECTION */
-
-.about-intro-image {
-  animation: aboutZoom 1s ease both;
-  transition: transform 0.4s ease;
-}
-
-.about-intro-image:hover {
-  transform: scale(1.03);
-}
-
-.about-intro-content {
-  animation: aboutSlideRight 1s ease both;
-}
-
-/* INTRO ICON */
-
-.intro-icon {
-  animation: aboutFloat 3s ease-in-out infinite;
-}
-
-/* MISSION AND VISION CARDS */
-
-.mission-card {
-  animation: aboutFadeUp 0.8s ease both;
-  transition: transform 0.4s ease,
-              box-shadow 0.4s ease;
-}
-
-.mission-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 15px 30px rgba(18, 52, 90, 0.12);
-}
-
-.mission-icon {
-  transition: transform 0.4s ease;
-}
-
-.mission-card:hover .mission-icon {
-  transform: scale(1.15) rotate(5deg);
-}
-
-/* CORE VALUES */
-
-.about-heading {
-  animation: aboutFadeUp 1s ease both;
-}
-
-.value-card {
-  animation: aboutFadeUp 0.8s ease both;
-  transition: transform 0.4s ease,
-              box-shadow 0.4s ease;
-}
-
-.value-card:hover {
-  transform: translateY(-12px) scale(1.02);
-  box-shadow: 0 12px 28px rgba(18, 52, 90, 0.13);
-}
-
-/* VALUE ICON */
-
-.value-icon {
-  transition: transform 0.4s ease;
-}
-
-.value-card:hover .value-icon {
-  transform: scale(1.15) rotate(8deg);
-}
-
-/* WHY CHOOSE US */
-
-.about-why-content {
-  animation: aboutSlideLeft 1s ease both;
-}
-
-.about-why-image {
-  animation: aboutZoom 1s ease both;
-  transition: transform 0.4s ease,
-              box-shadow 0.4s ease;
-}
-
-.about-why-image:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 15px 30px rgba(18, 52, 90, 0.2);
-}
-
-/* WHY ICON */
-
-.why-icon {
-  animation: aboutFloat 3s ease-in-out infinite;
-}
-
-/* CTA SECTION */
-
-.about-cta h2,
-.about-cta p {
-  animation: aboutFadeUp 1s ease both;
-}
-
-/* CTA BUTTON */
-
-.about-cta-btn {
-  transition: all 0.3s ease;
-}
-
-.about-cta-btn:hover {
-  transform: translateY(-5px) scale(1.04);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-}
-
-/* =================================
+/* =========================
    KEYFRAMES
-================================= */
+========================= */
 
 @keyframes aboutFadeUp {
   from {
@@ -670,7 +584,8 @@
 }
 
 @keyframes aboutFloat {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0);
   }
 
@@ -679,9 +594,9 @@
   }
 }
 
-/* =================================
+/* =========================
    REDUCED MOTION
-================================= */
+========================= */
 
 @media (prefers-reduced-motion: reduce) {
   .about-hero-content,
@@ -705,25 +620,58 @@
   .mission-card,
   .value-card,
   .about-why-image,
-  .about-cta-btn {
+  .about-cta-btn,
+  .about-intro-image {
     transition: none !important;
   }
 }
 
-
-
-
-
-/* RESPONSIVE DESIGN FOR ALL DEVICES */
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
 
 @media (max-width: 1024px) {
-  /* Tablet and small laptop */
+  .about-hero,
+  .about-intro,
+  .about-why {
+    gap: 35px;
+  }
 }
 
 @media (max-width: 768px) {
-  /* Tablet and mobile */
+  .about-hero-content h1 {
+    font-size: 40px;
+  }
+
+  .about-intro-content h2,
+  .about-why-content h2 {
+    font-size: 30px;
+  }
+
+  .mission-section {
+    gap: 20px;
+  }
 }
 
 @media (max-width: 480px) {
-  /* Small mobile devices */
+  .about-hero-content h1 {
+    font-size: 32px;
+  }
+
+  .about-hero-content > span,
+  .about-intro-content > span,
+  .about-heading > span,
+  .about-why-content > span {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+
+  .about-btn,
+  .about-cta-btn {
+    padding: 12px 22px;
+  }
+
+  .about-card-stats h3 {
+    font-size: 22px;
+  }
 }
